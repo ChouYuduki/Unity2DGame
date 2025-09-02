@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82055b779828df849b594ca457be54f7, type: 3}
+  m_Name: PlayerState_Idle
+  m_EditorClassIdentifier: 
+  stateName: R_Wait
+  animeTransPer: 0
+  decel: 20
+  fallSFX: {fileID: 8300000, guid: a0a6392638e134345a077d5e456bca92, type: 3}

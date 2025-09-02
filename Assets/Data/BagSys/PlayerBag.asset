@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adb2878e3dfd73e47b1c52233ce66da3, type: 3}
+  m_Name: PlayerBag
+  m_EditorClassIdentifier: 
+  itemList:
+  - {fileID: 11400000, guid: 69a72389f811c664d8d96b8e4443fde3, type: 2}
+  - {fileID: 11400000, guid: d10c4abf2a9e7aa4e937796c7d87a386, type: 2}
